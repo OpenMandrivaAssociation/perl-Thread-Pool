@@ -3,10 +3,10 @@
 Summary:	Group of threads for performing similar jobs
 Name:		perl-%{module_name}
 Version:	0.36
-Release:	1
+Release:	2
 License:	Artistic
 Group:		Development/Perl
-URL:		https://search.cpan.org/dist/Thread-Pool/
+URL:		https://metacpan.org/dist/Thread-Pool
 Source:		http://www.cpan.org/modules/by-module/Thread/%{module_name}-%{version}.tar.gz
 
 BuildArch: noarch
